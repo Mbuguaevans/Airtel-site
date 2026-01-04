@@ -1,0 +1,55 @@
+/* Navbar custom styles */
+.navbar {
+    margin-top: 20px;
+    border-bottom: 2px solid #000000;
+}
+
+.nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #E1306C !important;
+    background-color: #f8f9fa;
+    transform: translateY(-2px);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: #E1306C;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 80%;
+}
+
+.dropdown-item {
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #E1306C !important;
+    color: white !important;
+    transform: translateX(5px);
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.nav-item {
+    margin-right: 15px !important;
+}
+
+.nav-item:last-child {
+    margin-right: 0 !important;
+}

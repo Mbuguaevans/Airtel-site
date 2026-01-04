@@ -1,0 +1,162 @@
+/* Container - flexbox for two columns */
+.container1 {
+    width: 100%;
+    min-height: 160px;
+    background-color: #c41e3a;
+    padding: 30px 50px;
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;  /* Center everything horizontally */
+    gap: 80px;
+}
+
+/* H1 on the left side */
+.container1 h1 {
+    color: white;
+    font-size: 2rem;
+    margin: 0;
+    flex: 0 0 auto;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Right side container - LIMITED WIDTH */
+.right-content {
+    flex: 0 0 auto;  /* Don't grow! Stay your natural size */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;  /* Limit the maximum width */
+}
+
+/* Tab buttons container - FIXED WIDTH */
+.inside1 {
+    display: flex;
+    gap: 0;
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px;
+    width: fit-content;  /* Only as wide as content needs */
+}
+
+/* Individual tab buttons */
+.tab-btn {
+    padding: 12px 25px;
+    border: none;
+    background-color: transparent;
+    color: #666;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;  /* Keep text on one line */
+}
+
+.tab-btn:hover {
+    background-color: #f5f5f5;
+}
+
+.tab-btn.active {
+    background-color: white;
+    color: #c41e3a;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Form row - FIT CONTENT */
+.form-row {
+    display: flex;
+    gap: 15px;
+    align-items: stretch;
+    width: fit-content;  /* Only as wide as needed */
+}
+
+/* Input group - SPECIFIC WIDTH for phone numbers */
+.input-group {
+    display: flex;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+    width: 280px;  /* Fixed width just for phone numbers */
+}
+
+.input-group:focus-within {
+    border-color: #c41e3a;
+}
+
+/* Phone prefix */
+.prefix {
+    background-color: #f5f5f5;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    color: #333;
+    border-right: 1px solid #e0e0e0;
+    flex-shrink: 0;  /* Don't shrink */
+}
+
+/* Input field - SMALLER */
+.input-group input {
+    width: 180px;  /* Just enough for phone number */
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+.input-group input::placeholder {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+/* Action button - FIT CONTENT */
+.action-btn {
+    padding: 12px 25px;
+    background-color: #fff;
+    color: darkred;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;  /* Don't wrap text */
+    flex-shrink: 0;  /* Don't shrink */
+}
+
+.action-btn:hover {
+    background-color: #a01829;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(196, 30, 58, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .container1 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        justify-content: flex-start;
+    }
+
+    .form-row {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .input-group {
+        width: 100%;
+    }
+
+    .input-group input {
+        width: 100%;
+    }
+}

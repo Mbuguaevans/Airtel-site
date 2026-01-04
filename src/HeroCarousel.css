@@ -1,0 +1,20 @@
+/* Carousel custom styles */
+.carousel {
+    max-height: 45vh !important;
+    overflow: hidden;
+    background-color: #7ba4d0;
+}
+
+.carousel-inner {
+    height: 100%;
+}
+
+.carousel-item img {
+    object-fit: contain !important;
+    height: 45vh !important;
+    width: 100%;
+}
+
+/*.hero-section {*/
+/*    margin-top: 0px;*/
+/*}*/

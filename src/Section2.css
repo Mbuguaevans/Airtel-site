@@ -1,0 +1,54 @@
+/* Icons section container */
+.icons {
+    width: 100%;
+    padding: 40px 20px;
+    background-color: #f8f9fa;
+}
+
+/* List styling */
+.icons ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;  /* Wrap on smaller screens */
+}
+
+/* Individual list items */
+.icons li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 150px;
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.icons li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    background-color: #c41e3a;
+    color: white;
+}
+
+/* Icon styling */
+.icons li i {
+    font-size: 2rem;
+    color: #c41e3a;
+    transition: color 0.3s ease;
+}
+
+.icons li:hover i {
+    color: white;
+}
